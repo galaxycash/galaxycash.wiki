@@ -16,15 +16,15 @@
 	* **#rpcconnect=127.0.0.1**
 
 6.1) Open the file galaxycash.conf located in GalaxyCash data folder and add the following lines below:
-* **masternode=1**
-* **masternodeaddr=YOUR_DEDICATED_IP:51315**
-* **masternodeprivkey=THE KEY WHAT YOU GOT ON STEP 2**
-* **externalip=YOUR_DEDICATED_IP**
-* **nlogtimestamps=1**
-* **txindex=1**
-* **mnconflock=1**
-* **stake=0**
-*          **staking=0**
+*           masternode=1
+*           masternodeaddr=YOUR_DEDICATED_IP:51315
+*           masternodeprivkey=THE KEY WHAT YOU GOT ON STEP 2
+*           externalip=YOUR_DEDICATED_IP
+*           nlogtimestamps=1
+*           txindex=1
+*           mnconflock=1
+*           stake=0
+*           staking=0
 
 7) Create a file called masternode.conf in the GalaxyCash data folder and add the following parameters:
        *  **MN_ALIAS DEDICATEDIP:51315 MASTERNODE_PRIVKEY TRANSACTION_HASH INDEX**
