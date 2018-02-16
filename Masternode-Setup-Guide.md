@@ -27,7 +27,7 @@
 >             staking=0
 
 8) ### Create a file called masternode.conf in the GalaxyCash data folder and add the following parameters:
-*           MN_ALIAS DEDICATEDIP:51315 MASTERNODE_PRIVKEY TRANSACTION_HASH INDEX
+*           MN_ALIAS DEDICATEDIP:7604 MASTERNODE_PRIVKEY TRANSACTION_HASH INDEX
 
 >             MN_ALIAS = Name defined on the first step (on the tutorial is MN1) 
 >             DEDICATEDIP = Your dedicated external IP 
