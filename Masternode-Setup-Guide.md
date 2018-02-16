@@ -1,5 +1,6 @@
-1 - Open your wallet, go to console and type:
+1) Open your wallet, go to console and type:
 	getaccountaddress MN
+
 
 2) After you get your address type:
 	masternode genkey
