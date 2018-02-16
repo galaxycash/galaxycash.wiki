@@ -3,7 +3,7 @@
 
 
 2) After you get your address type:
-	**masternode genkey**
+	* **masternode genkey**
 
 3) Send exactly 5000 GCH to address generated in the first step (OBS: DON'T use AnonSend)
 
