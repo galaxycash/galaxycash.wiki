@@ -1,4 +1,4 @@
-1) # Open your wallet, go to console and type:
+1) ### Open your wallet, go to console and type:
 >             getaccountaddress MN
 
 
