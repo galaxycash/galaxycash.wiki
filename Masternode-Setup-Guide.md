@@ -1,21 +1,21 @@
-1) ## Open your wallet, go to console and type:
+1) # Open your wallet, go to console and type:
 >             getaccountaddress MN
 
 
-2) ## After you get your address type:
+2) # After you get your address type:
 >             masternode genkey
 
-3) ## Send exactly 5000 GCH to address generated in the first step (OBS: DON'T use AnonSend)
+3) # Send exactly 5000 GCH to address generated in the first step (OBS: DON'T use AnonSend)
 
-4) ## Wait for 13 confirmations
+4) # Wait for 13 confirmations
 
-5) ## Go back on the console and type:
+5) # Go back on the console and type:
 >             masternode outputs
 
-6) ## Save the output content got on STEP 5, close your wallet, open the file galaxycash.conf located in GalaxyCash data folder and comment # on the beginning of the rpcconnect line:
+6) # Save the output content got on STEP 5, close your wallet, open the file galaxycash.conf located in GalaxyCash data folder and comment # on the beginning of the rpcconnect line:
 >             #rpcconnect=127.0.0.1
 
-6.1) ## Open the file galaxycash.conf located in GalaxyCash data folder and add the following lines below:
+7) # Open the file galaxycash.conf located in GalaxyCash data folder and add the following lines below:
 >             masternode=1
 >             masternodeaddr=YOUR_DEDICATED_IP:51315
 >             masternodeprivkey=THE KEY WHAT YOU GOT ON STEP 2
@@ -26,7 +26,7 @@
 >             stake=0
 >             staking=0
 
-7) ## Create a file called masternode.conf in the GalaxyCash data folder and add the following parameters:
+8) # Create a file called masternode.conf in the GalaxyCash data folder and add the following parameters:
 *           MN_ALIAS DEDICATEDIP:51315 MASTERNODE_PRIVKEY TRANSACTION_HASH INDEX
 
 >             MN_ALIAS = Name defined on the first step (on the tutorial is MN1) 
@@ -35,4 +35,4 @@
 >             TRANSACTION_HASH = First data returned after typed the command on STEP 5 
 >             INDEX = Second data returned after typed the command on STEP 5 
 
-8) ## Open your wallet and wait for network shows that your new masternode is active! (you can wait few minutes and use the command masternode status on console to check)
+9) ## Open your wallet and wait for network shows that your new masternode is active! (you can wait few minutes and use the command masternode status on console to check)
