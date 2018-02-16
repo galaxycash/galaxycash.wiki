@@ -27,12 +27,12 @@
 *           staking=0
 
 7) ## Create a file called masternode.conf in the GalaxyCash data folder and add the following parameters:
-1.            MN_ALIAS DEDICATEDIP:51315 MASTERNODE_PRIVKEY TRANSACTION_HASH INDEX
+>             MN_ALIAS DEDICATEDIP:51315 MASTERNODE_PRIVKEY TRANSACTION_HASH INDEX
 
-1.            MN_ALIAS = Name defined on the first step (on the tutorial is MN1) 
-1.            DEDICATEDIP = Your dedicated external IP 
-1.            MASTERNODE_PRIVKEY = The private key got on STEP 2 
-1.            TRANSACTION_HASH = First data returned after typed the command on STEP 5 
-1.            INDEX = Second data returned after typed the command on STEP 5 
+>             MN_ALIAS = Name defined on the first step (on the tutorial is MN1) 
+>             DEDICATEDIP = Your dedicated external IP 
+>             MASTERNODE_PRIVKEY = The private key got on STEP 2 
+>             TRANSACTION_HASH = First data returned after typed the command on STEP 5 
+>             INDEX = Second data returned after typed the command on STEP 5 
 
 8) Open your wallet and wait for network shows that your new masternode is active! (you can wait few minutes and use the command masternode status on console to check)
