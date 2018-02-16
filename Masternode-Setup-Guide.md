@@ -17,7 +17,7 @@
 
 7) ### Open the file galaxycash.conf located in GalaxyCash data folder and add the following lines below:
 >             masternode=1
->             masternodeaddr=YOUR_DEDICATED_IP:51315
+>             masternodeaddr=YOUR_DEDICATED_IP:7604
 >             masternodeprivkey=THE KEY WHAT YOU GOT ON STEP 2
 >             externalip=YOUR_DEDICATED_IP
 >             nlogtimestamps=1
