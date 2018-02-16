@@ -1,5 +1,5 @@
 1) Open your wallet, go to console and type:
-	**getaccountaddress MN**
+	* **getaccountaddress MN**
 
 
 2) After you get your address type:
