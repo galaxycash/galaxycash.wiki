@@ -14,10 +14,9 @@ You need static(white) ip, and open port for MN in firewall for incoming connect
 5) ### Go back on the console and type:
 >             masternode outputs
 
-6) ### Save the output content got on STEP 5, close your wallet, open the file galaxycash.conf located in GalaxyCash data folder and comment # on the beginning of the rpcconnect line:
->             #rpcconnect=127.0.0.1
+6) ### Save the output content got on STEP 5, close your wallet, open the file galaxycash.conf located in GalaxyCash data folder
 
-7) ### Open the file galaxycash.conf located in GalaxyCash data folder and add the following lines below:
+7) ### Open the file galaxycash.conf located in GalaxyCash data folder and add the following lines:
 >             masternode=1
 >             masternodeaddr=YOUR_DEDICATED_IP:7604
 >             masternodeprivkey=THE KEY WHAT YOU GOT ON STEP 2
