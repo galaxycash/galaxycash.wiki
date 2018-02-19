@@ -26,6 +26,9 @@ You need static(white) ip, and open port for MN in firewall for incoming connect
 >             mnconflock=1
 >             stake=0
 >             staking=0
+>             discover=0
+>             server=0
+>             listen=1
 >             addnode=195.133.201.213:7604
 >             addnode=195.133.201.213:7688
 >             addnode=37.144.147.109:7604
