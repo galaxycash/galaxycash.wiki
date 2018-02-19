@@ -1,3 +1,5 @@
+You need static(white) ip, and open port for MN in firewall for incoming connections.
+
 1) ### Open your wallet, go to console and type:
 >             getaccountaddress MN
 
@@ -25,6 +27,14 @@
 >             mnconflock=1
 >             stake=0
 >             staking=0
+>             addnode=195.133.201.213:7604
+>             addnode=195.133.201.213:7688
+>             addnode=37.144.147.109:7604
+>             addnode=35.224.227.214:7604
+>             addnode=35.199.170.116:7604
+>             addnode=45.77.144.49:7604
+>             addnode=35.229.115.102:7604
+>             addnode=45.117.82.106:7604
 
 8) ### Create a file called masternode.conf in the GalaxyCash data folder and add the following parameters:
 *           MN_ALIAS DEDICATEDIP:7604 MASTERNODE_PRIVKEY TRANSACTION_HASH INDEX
