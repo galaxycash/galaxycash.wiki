@@ -1,4 +1,4 @@
-You need static(white) ip, and open port for MN in firewall for incoming connections.
+You need static(white) ip(v4), and open port for MN in firewall for incoming connections.
 
 1) ### Open your wallet, go to console and type:
 >             getaccountaddress MN
