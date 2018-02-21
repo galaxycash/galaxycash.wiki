@@ -2,17 +2,20 @@ You need static(white) ip(v4), and open port for MN in firewall for incoming con
 
 1) ### Open your wallet, go to console and type:
 >             getaccountaddress MN
-
+![](https://github.com/galaxycash/galaxycash/blob/master/doc/masternode/gennewaddress.png)
 
 2) ### After you get your address type:
 >             masternode genkey
+![](https://github.com/galaxycash/galaxycash/blob/master/doc/masternode/genkey.png)
 
 3) ### Send exactly 5000 GCH to address generated in the first step (OBS: DON'T use AnonSend)
+![](https://github.com/galaxycash/galaxycash/blob/master/doc/masternode/sendto0.png)
 
 4) ### Wait for 13 confirmations
 
 5) ### Go back on the console and type:
 >             masternode outputs
+![](https://github.com/galaxycash/galaxycash/blob/master/doc/masternode/outputs0.png)
 
 6) ### Save the output content got on STEP 5, close your wallet, open the file galaxycash.conf located in GalaxyCash data folder
 
@@ -48,3 +51,6 @@ You need static(white) ip(v4), and open port for MN in firewall for incoming con
 >             INDEX = Second data returned after typed the command on STEP 5 
 
 9) ### Open your wallet and wait for network shows that your new masternode is active! (you can wait few minutes and use the command masternode status on console to check)
+
+10) ### Open debug console and enter masternode start
+ ### For check masternode status, open debug console and enter masternode start
