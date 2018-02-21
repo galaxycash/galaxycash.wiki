@@ -52,5 +52,4 @@ You need static(white) ip(v4), and open port for MN in firewall for incoming con
 
 9) ### Open your wallet and wait for network shows that your new masternode is active! (you can wait few minutes and use the command masternode status on console to check)
 
-10) ### Open debug console and enter masternode start
- ### For check masternode status, open debug console and enter masternode start
+### For check masternode status, open debug console and enter masternode start
