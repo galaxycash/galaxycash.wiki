@@ -16,6 +16,8 @@
 >             TRANSACTION_HASH = First data returned after typed the command on STEP 3 
 >             INDEX = Second data returned after typed the command on STEP 3
 
+>             MN2 127.0.0.1:17604 35SP1bE9qHGmpD8KKHgKrAmLtVwAbKAwRUzAXaYdAXf2MkVvLpo a15d7288b22f2b8ec3d251cb2376240c87485b5fc6c454303240ce9fe44b1bfd 0
+
 5) ### Open your wallet and wait for network shows that your new masternode is active! (you can wait few minutes and use the command masternode status on console to check) 
 
 6) ### Goto masternodes page and check masternode online
