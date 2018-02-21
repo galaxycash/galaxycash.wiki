@@ -2,7 +2,7 @@ You need static(white) ip(v4), and open port for MN in firewall for incoming con
 Guide created in testnet, GalaxyCash addresses first Symbol is 'H', in mainnet 'G'
 
 1) ### Open your wallet, go to console and type:
->             getaccountaddress MN
+>             getaccountaddress MasterNode
 ![](https://github.com/galaxycash/galaxycash/blob/master/doc/masternode/gennewaddress.png)
 
 2) ### After you get your address type:
