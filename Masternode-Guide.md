@@ -1,4 +1,5 @@
 You need static(white) ip(v4), and open port for MN in firewall for incoming connections.
+Guide created in testnet, GalaxyCash addresses first Symbol is 'H', in mainnet 'G'
 
 1) ### Open your wallet, go to console and type:
 >             getaccountaddress MN
