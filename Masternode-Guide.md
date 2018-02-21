@@ -54,5 +54,3 @@ Guide created in testnet, GalaxyCash addresses first Symbol is 'H', in mainnet '
 >             MN 127.0.0.1:7604 35SP1bE9qHGmpD8KKHgKrAmLtVwAbKAwRUzAXaYdAXf2MkVvLpo ea096143b77988684a55068acf6a3eb269fee1ebc9ec81002bd72af430000dba 1
 
 9) ### Open your wallet and wait for network shows that your new masternode is active! (you can wait few minutes and use the command masternode status on console to check)
-
-### For check masternode status, open debug console and enter masternode start
