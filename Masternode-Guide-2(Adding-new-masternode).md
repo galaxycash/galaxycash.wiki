@@ -12,7 +12,7 @@
 
 >             MN_ALIAS = Name defined on the first step (on the tutorial is MN2) 
 >             DEDICATEDIP = Your dedicated external IP 
->             MASTERNODE_PRIVKEY = The private key got on STEP 2 
+>             MASTERNODE_PRIVKEY = The private key got on STEP 2(Guide 1) 
 >             TRANSACTION_HASH = First data returned after typed the command on STEP 3 
 >             INDEX = Second data returned after typed the command on STEP 3
 
