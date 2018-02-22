@@ -25,7 +25,6 @@ Guide created in testnet, GalaxyCash addresses first Symbol is 'H', in mainnet '
 >             masternodeprivkey=THE KEY WHAT YOU GOT ON STEP 2
 >             externalip=YOUR_DEDICATED_IP
 >             txindex=1
->             mnconflock=1
 >             gen=0
 >             stake=0
 >             staking=0
