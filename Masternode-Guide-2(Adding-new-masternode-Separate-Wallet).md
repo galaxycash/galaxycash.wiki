@@ -4,4 +4,4 @@
 >             port=PORT
 
 ### In masternode.conf
->             MN IP:PORT 35SP1bE9qHGmpD8KKHgKrAmLtVwAbKAwRUzAXaYdAXf2MkVvLpo a15d7288b22f2b8ec3d251cb2376240c87485b5fc6c454303240ce9fe44b1bfd 0
+>             MN IP:PORT PRIVKEY TRANSACTION_HASH OUTPUT_INDEX
