@@ -22,3 +22,5 @@
 
 6) ### Goto masternodes page and check masternode online
 ![](https://github.com/galaxycash/galaxycash/blob/master/doc/masternode/mn.png)
+
+### For start idle nodes use commands masternode start-alias, masternode start-many
