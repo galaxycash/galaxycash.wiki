@@ -26,20 +26,13 @@ Guide created in testnet, GalaxyCash addresses first Symbol is 'H', in mainnet '
 >             externalip=YOUR_DEDICATED_IP
 >             txindex=1
 >             gen=0
->             stake=0
 >             staking=0
 >             discover=0
 >             server=0
 >             listen=1
 >             enableaccounts=1
 >             addnode=195.133.201.213:7604
->             addnode=195.133.201.213:7688
->             addnode=37.144.147.109:7604
->             addnode=35.224.227.214:7604
->             addnode=35.199.170.116:7604
->             addnode=45.77.144.49:7604
->             addnode=35.229.115.102:7604
->             addnode=45.117.82.106:7604
+>             addnode=195.133.147.242:9992
 
 8) ### Create a file called masternode.conf in the GalaxyCash data folder and add the following parameters:
 *           MN_ALIAS DEDICATEDIP:7604 MASTERNODE_PRIVKEY TRANSACTION_HASH INDEX
